@@ -81,6 +81,7 @@
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/abdi7d/LeetCode_Solution/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1268-search-suggestions-system](https://github.com/abdi7d/LeetCode_Solution/tree/master/1268-search-suggestions-system) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/abdi7d/LeetCode_Solution/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/abdi7d/LeetCode_Solution/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/abdi7d/LeetCode_Solution/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2352-equal-row-and-column-pairs](https://github.com/abdi7d/LeetCode_Solution/tree/master/2352-equal-row-and-column-pairs) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/abdi7d/LeetCode_Solution/tree/master/2462-total-cost-to-hire-k-workers) |
@@ -343,6 +344,7 @@
 | [0875-koko-eating-bananas](https://github.com/abdi7d/LeetCode_Solution/tree/master/0875-koko-eating-bananas) |
 | [1027-longest-arithmetic-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/1027-longest-arithmetic-subsequence) |
 | [1268-search-suggestions-system](https://github.com/abdi7d/LeetCode_Solution/tree/master/1268-search-suggestions-system) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/abdi7d/LeetCode_Solution/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/abdi7d/LeetCode_Solution/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Heap (Priority Queue)
 |  |
@@ -744,6 +746,7 @@
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/abdi7d/LeetCode_Solution/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 ## Segment Tree
 |  |
 | ------- |
@@ -753,4 +756,5 @@
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/abdi7d/LeetCode_Solution/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/abdi7d/LeetCode_Solution/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 <!---LeetCode Topics End-->
