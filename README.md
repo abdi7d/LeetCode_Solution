@@ -249,6 +249,7 @@
 | [0050-powx-n](https://github.com/abdi7d/LeetCode_Solution/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/abdi7d/LeetCode_Solution/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/abdi7d/LeetCode_Solution/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/abdi7d/LeetCode_Solution/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/abdi7d/LeetCode_Solution/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/abdi7d/LeetCode_Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0172-factorial-trailing-zeroes) |
@@ -295,6 +296,7 @@
 | [0064-minimum-path-sum](https://github.com/abdi7d/LeetCode_Solution/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/abdi7d/LeetCode_Solution/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/abdi7d/LeetCode_Solution/tree/master/0072-edit-distance) |
+| [0096-unique-binary-search-trees](https://github.com/abdi7d/LeetCode_Solution/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/abdi7d/LeetCode_Solution/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/abdi7d/LeetCode_Solution/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/abdi7d/LeetCode_Solution/tree/master/0118-pascals-triangle) |
@@ -562,6 +564,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/abdi7d/LeetCode_Solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/abdi7d/LeetCode_Solution/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0101-symmetric-tree) |
@@ -595,6 +598,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/abdi7d/LeetCode_Solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/abdi7d/LeetCode_Solution/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0101-symmetric-tree) |
@@ -626,6 +630,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/abdi7d/LeetCode_Solution/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/abdi7d/LeetCode_Solution/tree/master/0173-binary-search-tree-iterator) |
