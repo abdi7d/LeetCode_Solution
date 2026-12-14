@@ -69,6 +69,7 @@
 | [0427-construct-quad-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0427-construct-quad-tree) |
 | [0435-non-overlapping-intervals](https://github.com/abdi7d/LeetCode_Solution/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/abdi7d/LeetCode_Solution/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0474-ones-and-zeroes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0474-ones-and-zeroes) |
 | [0502-ipo](https://github.com/abdi7d/LeetCode_Solution/tree/master/0502-ipo) |
 | [0518-coin-change-ii](https://github.com/abdi7d/LeetCode_Solution/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/abdi7d/LeetCode_Solution/tree/master/0560-subarray-sum-equals-k) |
@@ -203,6 +204,7 @@
 | [0389-find-the-difference](https://github.com/abdi7d/LeetCode_Solution/tree/master/0389-find-the-difference) |
 | [0399-evaluate-division](https://github.com/abdi7d/LeetCode_Solution/tree/master/0399-evaluate-division) |
 | [0433-minimum-genetic-mutation](https://github.com/abdi7d/LeetCode_Solution/tree/master/0433-minimum-genetic-mutation) |
+| [0474-ones-and-zeroes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0474-ones-and-zeroes) |
 | [0649-dota2-senate](https://github.com/abdi7d/LeetCode_Solution/tree/master/0649-dota2-senate) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/abdi7d/LeetCode_Solution/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0763-partition-labels](https://github.com/abdi7d/LeetCode_Solution/tree/master/0763-partition-labels) |
@@ -319,6 +321,7 @@
 | [0377-combination-sum-iv](https://github.com/abdi7d/LeetCode_Solution/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/abdi7d/LeetCode_Solution/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/abdi7d/LeetCode_Solution/tree/master/0435-non-overlapping-intervals) |
+| [0474-ones-and-zeroes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0474-ones-and-zeroes) |
 | [0518-coin-change-ii](https://github.com/abdi7d/LeetCode_Solution/tree/master/0518-coin-change-ii) |
 | [0646-maximum-length-of-pair-chain](https://github.com/abdi7d/LeetCode_Solution/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/0673-number-of-longest-increasing-subsequence) |
@@ -747,6 +750,7 @@
 | ------- |
 | [0279-perfect-squares](https://github.com/abdi7d/LeetCode_Solution/tree/master/0279-perfect-squares) |
 | [0416-partition-equal-subset-sum](https://github.com/abdi7d/LeetCode_Solution/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0474-ones-and-zeroes) |
 | [0518-coin-change-ii](https://github.com/abdi7d/LeetCode_Solution/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
@@ -757,6 +761,7 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/abdi7d/LeetCode_Solution/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0474-ones-and-zeroes) |
 ## Prefix Sum
 |  |
 | ------- |
