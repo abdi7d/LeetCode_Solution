@@ -337,6 +337,7 @@
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/abdi7d/LeetCode_Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [2140-solving-questions-with-brainpower](https://github.com/abdi7d/LeetCode_Solution/tree/master/2140-solving-questions-with-brainpower) |
+| [2466-count-ways-to-build-good-strings](https://github.com/abdi7d/LeetCode_Solution/tree/master/2466-count-ways-to-build-good-strings) |
 ## Greedy
 |  |
 | ------- |
