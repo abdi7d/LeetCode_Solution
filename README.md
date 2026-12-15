@@ -88,6 +88,7 @@
 | [1268-search-suggestions-system](https://github.com/abdi7d/LeetCode_Solution/tree/master/1268-search-suggestions-system) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/abdi7d/LeetCode_Solution/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/abdi7d/LeetCode_Solution/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
+| [2140-solving-questions-with-brainpower](https://github.com/abdi7d/LeetCode_Solution/tree/master/2140-solving-questions-with-brainpower) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/abdi7d/LeetCode_Solution/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2352-equal-row-and-column-pairs](https://github.com/abdi7d/LeetCode_Solution/tree/master/2352-equal-row-and-column-pairs) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/abdi7d/LeetCode_Solution/tree/master/2462-total-cost-to-hire-k-workers) |
@@ -335,6 +336,7 @@
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/abdi7d/LeetCode_Solution/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/abdi7d/LeetCode_Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [2140-solving-questions-with-brainpower](https://github.com/abdi7d/LeetCode_Solution/tree/master/2140-solving-questions-with-brainpower) |
 ## Greedy
 |  |
 | ------- |
