@@ -512,6 +512,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/abdi7d/LeetCode_Solution/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/abdi7d/LeetCode_Solution/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -543,6 +544,7 @@
 | [0530-minimum-absolute-difference-in-bst](https://github.com/abdi7d/LeetCode_Solution/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/abdi7d/LeetCode_Solution/tree/master/0841-keys-and-rooms) |
 | [0909-snakes-and-ladders](https://github.com/abdi7d/LeetCode_Solution/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/abdi7d/LeetCode_Solution/tree/master/0994-rotting-oranges) |
@@ -566,6 +568,7 @@
 | [0210-course-schedule-ii](https://github.com/abdi7d/LeetCode_Solution/tree/master/0210-course-schedule-ii) |
 | [0399-evaluate-division](https://github.com/abdi7d/LeetCode_Solution/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/abdi7d/LeetCode_Solution/tree/master/0841-keys-and-rooms) |
 | [1192-critical-connections-in-a-network](https://github.com/abdi7d/LeetCode_Solution/tree/master/1192-critical-connections-in-a-network) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/abdi7d/LeetCode_Solution/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
@@ -686,6 +689,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/abdi7d/LeetCode_Solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/abdi7d/LeetCode_Solution/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 ## Memoization
 |  |
 | ------- |
@@ -810,4 +814,12 @@
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/abdi7d/LeetCode_Solution/tree/master/1192-critical-connections-in-a-network) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
