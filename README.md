@@ -515,6 +515,7 @@
 | [0841-keys-and-rooms](https://github.com/abdi7d/LeetCode_Solution/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/abdi7d/LeetCode_Solution/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1192-critical-connections-in-a-network](https://github.com/abdi7d/LeetCode_Solution/tree/master/1192-critical-connections-in-a-network) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/abdi7d/LeetCode_Solution/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
@@ -566,6 +567,7 @@
 | [0399-evaluate-division](https://github.com/abdi7d/LeetCode_Solution/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/abdi7d/LeetCode_Solution/tree/master/0841-keys-and-rooms) |
+| [1192-critical-connections-in-a-network](https://github.com/abdi7d/LeetCode_Solution/tree/master/1192-critical-connections-in-a-network) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/abdi7d/LeetCode_Solution/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 ## Shortest Path
 |  |
@@ -800,4 +802,12 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/abdi7d/LeetCode_Solution/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/abdi7d/LeetCode_Solution/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/abdi7d/LeetCode_Solution/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/abdi7d/LeetCode_Solution/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
