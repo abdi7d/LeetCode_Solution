@@ -68,6 +68,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/abdi7d/LeetCode_Solution/tree/master/0416-partition-equal-subset-sum) |
 | [0427-construct-quad-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0427-construct-quad-tree) |
 | [0435-non-overlapping-intervals](https://github.com/abdi7d/LeetCode_Solution/tree/master/0435-non-overlapping-intervals) |
+| [0436-find-right-interval](https://github.com/abdi7d/LeetCode_Solution/tree/master/0436-find-right-interval) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/abdi7d/LeetCode_Solution/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0474-ones-and-zeroes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0474-ones-and-zeroes) |
 | [0502-ipo](https://github.com/abdi7d/LeetCode_Solution/tree/master/0502-ipo) |
@@ -130,6 +131,7 @@
 | [0354-russian-doll-envelopes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0354-russian-doll-envelopes) |
 | [0389-find-the-difference](https://github.com/abdi7d/LeetCode_Solution/tree/master/0389-find-the-difference) |
 | [0435-non-overlapping-intervals](https://github.com/abdi7d/LeetCode_Solution/tree/master/0435-non-overlapping-intervals) |
+| [0436-find-right-interval](https://github.com/abdi7d/LeetCode_Solution/tree/master/0436-find-right-interval) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/abdi7d/LeetCode_Solution/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0502-ipo](https://github.com/abdi7d/LeetCode_Solution/tree/master/0502-ipo) |
 | [0646-maximum-length-of-pair-chain](https://github.com/abdi7d/LeetCode_Solution/tree/master/0646-maximum-length-of-pair-chain) |
@@ -368,6 +370,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0354-russian-doll-envelopes) |
 | [0374-guess-number-higher-or-lower](https://github.com/abdi7d/LeetCode_Solution/tree/master/0374-guess-number-higher-or-lower) |
+| [0436-find-right-interval](https://github.com/abdi7d/LeetCode_Solution/tree/master/0436-find-right-interval) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/abdi7d/LeetCode_Solution/tree/master/0875-koko-eating-bananas) |
 | [1027-longest-arithmetic-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/1027-longest-arithmetic-subsequence) |
