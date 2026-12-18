@@ -90,6 +90,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/abdi7d/LeetCode_Solution/tree/master/1207-unique-number-of-occurrences) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/abdi7d/LeetCode_Solution/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1268-search-suggestions-system](https://github.com/abdi7d/LeetCode_Solution/tree/master/1268-search-suggestions-system) |
+| [1306-jump-game-iii](https://github.com/abdi7d/LeetCode_Solution/tree/master/1306-jump-game-iii) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/abdi7d/LeetCode_Solution/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/abdi7d/LeetCode_Solution/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2140-solving-questions-with-brainpower](https://github.com/abdi7d/LeetCode_Solution/tree/master/2140-solving-questions-with-brainpower) |
@@ -530,6 +531,7 @@
 | [0872-leaf-similar-trees](https://github.com/abdi7d/LeetCode_Solution/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1192-critical-connections-in-a-network](https://github.com/abdi7d/LeetCode_Solution/tree/master/1192-critical-connections-in-a-network) |
+| [1306-jump-game-iii](https://github.com/abdi7d/LeetCode_Solution/tree/master/1306-jump-game-iii) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1376-time-needed-to-inform-all-employees](https://github.com/abdi7d/LeetCode_Solution/tree/master/1376-time-needed-to-inform-all-employees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -566,6 +568,7 @@
 | [0994-rotting-oranges](https://github.com/abdi7d/LeetCode_Solution/tree/master/0994-rotting-oranges) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/abdi7d/LeetCode_Solution/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1306-jump-game-iii](https://github.com/abdi7d/LeetCode_Solution/tree/master/1306-jump-game-iii) |
 | [1376-time-needed-to-inform-all-employees](https://github.com/abdi7d/LeetCode_Solution/tree/master/1376-time-needed-to-inform-all-employees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/abdi7d/LeetCode_Solution/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
