@@ -85,6 +85,7 @@
 | [0909-snakes-and-ladders](https://github.com/abdi7d/LeetCode_Solution/tree/master/0909-snakes-and-ladders) |
 | [0918-maximum-sum-circular-subarray](https://github.com/abdi7d/LeetCode_Solution/tree/master/0918-maximum-sum-circular-subarray) |
 | [0994-rotting-oranges](https://github.com/abdi7d/LeetCode_Solution/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/abdi7d/LeetCode_Solution/tree/master/1020-number-of-enclaves) |
 | [1027-longest-arithmetic-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/1027-longest-arithmetic-subsequence) |
 | [1035-uncrossed-lines](https://github.com/abdi7d/LeetCode_Solution/tree/master/1035-uncrossed-lines) |
 | [1207-unique-number-of-occurrences](https://github.com/abdi7d/LeetCode_Solution/tree/master/1207-unique-number-of-occurrences) |
@@ -438,6 +439,7 @@
 | [0542-01-matrix](https://github.com/abdi7d/LeetCode_Solution/tree/master/0542-01-matrix) |
 | [0909-snakes-and-ladders](https://github.com/abdi7d/LeetCode_Solution/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/abdi7d/LeetCode_Solution/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/abdi7d/LeetCode_Solution/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/1254-number-of-closed-islands) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/abdi7d/LeetCode_Solution/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2352-equal-row-and-column-pairs](https://github.com/abdi7d/LeetCode_Solution/tree/master/2352-equal-row-and-column-pairs) |
@@ -533,6 +535,7 @@
 | [0841-keys-and-rooms](https://github.com/abdi7d/LeetCode_Solution/tree/master/0841-keys-and-rooms) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/abdi7d/LeetCode_Solution/tree/master/0872-leaf-similar-trees) |
+| [1020-number-of-enclaves](https://github.com/abdi7d/LeetCode_Solution/tree/master/1020-number-of-enclaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1192-critical-connections-in-a-network](https://github.com/abdi7d/LeetCode_Solution/tree/master/1192-critical-connections-in-a-network) |
 | [1254-number-of-closed-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/1254-number-of-closed-islands) |
@@ -572,6 +575,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0909-snakes-and-ladders](https://github.com/abdi7d/LeetCode_Solution/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/abdi7d/LeetCode_Solution/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/abdi7d/LeetCode_Solution/tree/master/1020-number-of-enclaves) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/abdi7d/LeetCode_Solution/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/1254-number-of-closed-islands) |
@@ -588,6 +592,7 @@
 | [0200-number-of-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/abdi7d/LeetCode_Solution/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/abdi7d/LeetCode_Solution/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/1254-number-of-closed-islands) |
 ## Graph Theory
 |  |
