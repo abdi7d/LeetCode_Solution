@@ -79,6 +79,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/abdi7d/LeetCode_Solution/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/abdi7d/LeetCode_Solution/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
 | [0739-daily-temperatures](https://github.com/abdi7d/LeetCode_Solution/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
@@ -144,6 +145,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/abdi7d/LeetCode_Solution/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0502-ipo](https://github.com/abdi7d/LeetCode_Solution/tree/master/0502-ipo) |
 | [0646-maximum-length-of-pair-chain](https://github.com/abdi7d/LeetCode_Solution/tree/master/0646-maximum-length-of-pair-chain) |
+| [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
 | [1268-search-suggestions-system](https://github.com/abdi7d/LeetCode_Solution/tree/master/1268-search-suggestions-system) |
 | [1657-determine-if-two-strings-are-close](https://github.com/abdi7d/LeetCode_Solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/abdi7d/LeetCode_Solution/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -178,6 +180,7 @@
 | [0389-find-the-difference](https://github.com/abdi7d/LeetCode_Solution/tree/master/0389-find-the-difference) |
 | [0433-minimum-genetic-mutation](https://github.com/abdi7d/LeetCode_Solution/tree/master/0433-minimum-genetic-mutation) |
 | [0560-subarray-sum-equals-k](https://github.com/abdi7d/LeetCode_Solution/tree/master/0560-subarray-sum-equals-k) |
+| [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
 | [0763-partition-labels](https://github.com/abdi7d/LeetCode_Solution/tree/master/0763-partition-labels) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -223,6 +226,7 @@
 | [0474-ones-and-zeroes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0474-ones-and-zeroes) |
 | [0649-dota2-senate](https://github.com/abdi7d/LeetCode_Solution/tree/master/0649-dota2-senate) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/abdi7d/LeetCode_Solution/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
+| [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
 | [0763-partition-labels](https://github.com/abdi7d/LeetCode_Solution/tree/master/0763-partition-labels) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
 | [1143-longest-common-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/1143-longest-common-subsequence) |
@@ -536,6 +540,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
 | [0797-all-paths-from-source-to-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
@@ -576,6 +581,7 @@
 | [0542-01-matrix](https://github.com/abdi7d/LeetCode_Solution/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
 | [0797-all-paths-from-source-to-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
@@ -601,6 +607,7 @@
 | [0200-number-of-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/abdi7d/LeetCode_Solution/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
 | [1020-number-of-enclaves](https://github.com/abdi7d/LeetCode_Solution/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/1254-number-of-closed-islands) |
