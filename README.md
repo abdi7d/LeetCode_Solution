@@ -79,6 +79,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/abdi7d/LeetCode_Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0646-maximum-length-of-pair-chain](https://github.com/abdi7d/LeetCode_Solution/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0695-max-area-of-island](https://github.com/abdi7d/LeetCode_Solution/tree/master/0695-max-area-of-island) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/abdi7d/LeetCode_Solution/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0739-daily-temperatures](https://github.com/abdi7d/LeetCode_Solution/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -441,6 +442,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/abdi7d/LeetCode_Solution/tree/master/0417-pacific-atlantic-water-flow) |
 | [0427-construct-quad-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0427-construct-quad-tree) |
 | [0542-01-matrix](https://github.com/abdi7d/LeetCode_Solution/tree/master/0542-01-matrix) |
+| [0695-max-area-of-island](https://github.com/abdi7d/LeetCode_Solution/tree/master/0695-max-area-of-island) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/abdi7d/LeetCode_Solution/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0909-snakes-and-ladders](https://github.com/abdi7d/LeetCode_Solution/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/abdi7d/LeetCode_Solution/tree/master/0994-rotting-oranges) |
@@ -536,6 +538,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0695-max-area-of-island](https://github.com/abdi7d/LeetCode_Solution/tree/master/0695-max-area-of-island) |
 | [0797-all-paths-from-source-to-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/abdi7d/LeetCode_Solution/tree/master/0841-keys-and-rooms) |
@@ -576,6 +579,7 @@
 | [0542-01-matrix](https://github.com/abdi7d/LeetCode_Solution/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0695-max-area-of-island](https://github.com/abdi7d/LeetCode_Solution/tree/master/0695-max-area-of-island) |
 | [0797-all-paths-from-source-to-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/abdi7d/LeetCode_Solution/tree/master/0841-keys-and-rooms) |
@@ -600,6 +604,7 @@
 | [0200-number-of-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/abdi7d/LeetCode_Solution/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/abdi7d/LeetCode_Solution/tree/master/0695-max-area-of-island) |
 | [1020-number-of-enclaves](https://github.com/abdi7d/LeetCode_Solution/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/1254-number-of-closed-islands) |
 ## Graph Theory
