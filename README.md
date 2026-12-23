@@ -632,6 +632,7 @@
 | [1129-shortest-path-with-alternating-colors](https://github.com/abdi7d/LeetCode_Solution/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1192-critical-connections-in-a-network](https://github.com/abdi7d/LeetCode_Solution/tree/master/1192-critical-connections-in-a-network) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/abdi7d/LeetCode_Solution/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/abdi7d/LeetCode_Solution/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Shortest Path
 |  |
 | ------- |
@@ -889,4 +890,5 @@
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0797-all-paths-from-source-to-target) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/abdi7d/LeetCode_Solution/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 <!---LeetCode Topics End-->
