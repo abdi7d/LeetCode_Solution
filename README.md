@@ -89,6 +89,7 @@
 | [0918-maximum-sum-circular-subarray](https://github.com/abdi7d/LeetCode_Solution/tree/master/0918-maximum-sum-circular-subarray) |
 | [0934-shortest-bridge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0934-shortest-bridge) |
 | [0994-rotting-oranges](https://github.com/abdi7d/LeetCode_Solution/tree/master/0994-rotting-oranges) |
+| [0997-find-the-town-judge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0997-find-the-town-judge) |
 | [1020-number-of-enclaves](https://github.com/abdi7d/LeetCode_Solution/tree/master/1020-number-of-enclaves) |
 | [1027-longest-arithmetic-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/1027-longest-arithmetic-subsequence) |
 | [1035-uncrossed-lines](https://github.com/abdi7d/LeetCode_Solution/tree/master/1035-uncrossed-lines) |
@@ -185,6 +186,7 @@
 | [0763-partition-labels](https://github.com/abdi7d/LeetCode_Solution/tree/master/0763-partition-labels) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0997-find-the-town-judge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0997-find-the-town-judge) |
 | [1027-longest-arithmetic-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/1027-longest-arithmetic-subsequence) |
 | [1207-unique-number-of-occurrences](https://github.com/abdi7d/LeetCode_Solution/tree/master/1207-unique-number-of-occurrences) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/abdi7d/LeetCode_Solution/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
@@ -626,6 +628,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/abdi7d/LeetCode_Solution/tree/master/0841-keys-and-rooms) |
+| [0997-find-the-town-judge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0997-find-the-town-judge) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/abdi7d/LeetCode_Solution/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1192-critical-connections-in-a-network](https://github.com/abdi7d/LeetCode_Solution/tree/master/1192-critical-connections-in-a-network) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/abdi7d/LeetCode_Solution/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
