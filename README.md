@@ -230,6 +230,7 @@
 | [0389-find-the-difference](https://github.com/abdi7d/LeetCode_Solution/tree/master/0389-find-the-difference) |
 | [0399-evaluate-division](https://github.com/abdi7d/LeetCode_Solution/tree/master/0399-evaluate-division) |
 | [0433-minimum-genetic-mutation](https://github.com/abdi7d/LeetCode_Solution/tree/master/0433-minimum-genetic-mutation) |
+| [0459-repeated-substring-pattern](https://github.com/abdi7d/LeetCode_Solution/tree/master/0459-repeated-substring-pattern) |
 | [0474-ones-and-zeroes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0474-ones-and-zeroes) |
 | [0649-dota2-senate](https://github.com/abdi7d/LeetCode_Solution/tree/master/0649-dota2-senate) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/abdi7d/LeetCode_Solution/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
@@ -751,6 +752,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/abdi7d/LeetCode_Solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/abdi7d/LeetCode_Solution/tree/master/0459-repeated-substring-pattern) |
 ## Sliding Window
 |  |
 | ------- |
@@ -906,4 +908,12 @@
 |  |
 | ------- |
 | [1146-snapshot-array](https://github.com/abdi7d/LeetCode_Solution/tree/master/1146-snapshot-array) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/abdi7d/LeetCode_Solution/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/abdi7d/LeetCode_Solution/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
