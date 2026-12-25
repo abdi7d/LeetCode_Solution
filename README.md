@@ -100,6 +100,7 @@
 | [1254-number-of-closed-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/1254-number-of-closed-islands) |
 | [1268-search-suggestions-system](https://github.com/abdi7d/LeetCode_Solution/tree/master/1268-search-suggestions-system) |
 | [1306-jump-game-iii](https://github.com/abdi7d/LeetCode_Solution/tree/master/1306-jump-game-iii) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/abdi7d/LeetCode_Solution/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/abdi7d/LeetCode_Solution/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2140-solving-questions-with-brainpower](https://github.com/abdi7d/LeetCode_Solution/tree/master/2140-solving-questions-with-brainpower) |
@@ -151,6 +152,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/abdi7d/LeetCode_Solution/tree/master/0646-maximum-length-of-pair-chain) |
 | [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
 | [1268-search-suggestions-system](https://github.com/abdi7d/LeetCode_Solution/tree/master/1268-search-suggestions-system) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1657-determine-if-two-strings-are-close](https://github.com/abdi7d/LeetCode_Solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/abdi7d/LeetCode_Solution/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2542-maximum-subsequence-score](https://github.com/abdi7d/LeetCode_Solution/tree/master/2542-maximum-subsequence-score) |
