@@ -240,6 +240,7 @@
 | [0763-partition-labels](https://github.com/abdi7d/LeetCode_Solution/tree/master/0763-partition-labels) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
 | [0981-time-based-key-value-store](https://github.com/abdi7d/LeetCode_Solution/tree/master/0981-time-based-key-value-store) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/abdi7d/LeetCode_Solution/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1143-longest-common-subsequence](https://github.com/abdi7d/LeetCode_Solution/tree/master/1143-longest-common-subsequence) |
 | [1268-search-suggestions-system](https://github.com/abdi7d/LeetCode_Solution/tree/master/1268-search-suggestions-system) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/abdi7d/LeetCode_Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -629,6 +630,7 @@
 | [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
 | [1020-number-of-enclaves](https://github.com/abdi7d/LeetCode_Solution/tree/master/1020-number-of-enclaves) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/abdi7d/LeetCode_Solution/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1254-number-of-closed-islands](https://github.com/abdi7d/LeetCode_Solution/tree/master/1254-number-of-closed-islands) |
 ## Graph Theory
 |  |
