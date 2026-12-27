@@ -559,6 +559,7 @@
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
+| [0785-is-graph-bipartite](https://github.com/abdi7d/LeetCode_Solution/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
@@ -601,6 +602,7 @@
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/abdi7d/LeetCode_Solution/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
+| [0785-is-graph-bipartite](https://github.com/abdi7d/LeetCode_Solution/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
@@ -628,6 +630,7 @@
 | [0399-evaluate-division](https://github.com/abdi7d/LeetCode_Solution/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
 | [0721-accounts-merge](https://github.com/abdi7d/LeetCode_Solution/tree/master/0721-accounts-merge) |
+| [0785-is-graph-bipartite](https://github.com/abdi7d/LeetCode_Solution/tree/master/0785-is-graph-bipartite) |
 | [0839-similar-string-groups](https://github.com/abdi7d/LeetCode_Solution/tree/master/0839-similar-string-groups) |
 | [1020-number-of-enclaves](https://github.com/abdi7d/LeetCode_Solution/tree/master/1020-number-of-enclaves) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/abdi7d/LeetCode_Solution/tree/master/1061-lexicographically-smallest-equivalent-string) |
@@ -640,6 +643,7 @@
 | [0210-course-schedule-ii](https://github.com/abdi7d/LeetCode_Solution/tree/master/0210-course-schedule-ii) |
 | [0399-evaluate-division](https://github.com/abdi7d/LeetCode_Solution/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/abdi7d/LeetCode_Solution/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/abdi7d/LeetCode_Solution/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/abdi7d/LeetCode_Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/abdi7d/LeetCode_Solution/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/abdi7d/LeetCode_Solution/tree/master/0841-keys-and-rooms) |
@@ -920,4 +924,12 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/abdi7d/LeetCode_Solution/tree/master/0459-repeated-substring-pattern) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/abdi7d/LeetCode_Solution/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/abdi7d/LeetCode_Solution/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
