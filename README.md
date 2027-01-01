@@ -29,6 +29,7 @@
 | [0073-set-matrix-zeroes](https://github.com/abdi7d/LeetCode_Solution/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/abdi7d/LeetCode_Solution/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/abdi7d/LeetCode_Solution/tree/master/0079-word-search) |
+| [0084-largest-rectangle-in-histogram](https://github.com/abdi7d/LeetCode_Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/abdi7d/LeetCode_Solution/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/abdi7d/LeetCode_Solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/abdi7d/LeetCode_Solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -492,6 +493,7 @@
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/abdi7d/LeetCode_Solution/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/abdi7d/LeetCode_Solution/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/abdi7d/LeetCode_Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/abdi7d/LeetCode_Solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/abdi7d/LeetCode_Solution/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/abdi7d/LeetCode_Solution/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -506,6 +508,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/abdi7d/LeetCode_Solution/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/abdi7d/LeetCode_Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/abdi7d/LeetCode_Solution/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/abdi7d/LeetCode_Solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Divide and Conquer
@@ -937,4 +940,8 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/abdi7d/LeetCode_Solution/tree/master/0785-is-graph-bipartite) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/abdi7d/LeetCode_Solution/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
